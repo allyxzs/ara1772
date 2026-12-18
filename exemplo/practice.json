@@ -1,0 +1,38 @@
+{
+  "drills": [
+    {
+      "name": "straight reds",
+      "made": 18,
+      "total": 20,
+      "cut_angle": 5
+    },
+    {
+      "name": "long blues",
+      "made": 9,
+      "total": 20,
+      "cut_angle": 18
+    },
+    {
+      "name": "black off spot",
+      "made": 13,
+      "total": 20,
+      "cut_angle": 32
+    },
+    {
+      "name": "cushion escapes",
+      "made": 11,
+      "total": 15,
+      "cut_angle": 45
+    }
+  ],
+  "breaks": [
+    24,
+    38,
+    12,
+    74,
+    31,
+    47,
+    18,
+    56
+  ]
+}
